@@ -1,4 +1,4 @@
-## Live Link: trackly-8qdfxnur7-preethikas-projects-749b9ea0.vercel.app
+Live Link: trackly-8qdfxnur7-preethikas-projects-749b9ea0.vercel.app
 
 ## Trackly – AI-Powered Job Tracker
 Trackly is an AI-powered job application tracker built to help users manage and optimize their job search process through a clean, responsive dashboard and intelligent insights.
