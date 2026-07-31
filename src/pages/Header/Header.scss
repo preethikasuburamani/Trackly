@@ -1,0 +1,55 @@
+
+@use "../../Sass/variable" as *;
+
+.header-container {
+  height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 40px;
+
+  background: rgba(255,255,255,.05);
+
+  backdrop-filter: blur(20px);
+
+  border-bottom: 1px solid $border;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo h1 {
+  color: $primarytext;
+  cursor: pointer;
+}
+
+.nav-links ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  cursor: pointer;
+
+  transition: .3s;
+
+  &:hover {
+    color: $primarytext;
+  }
+}
+
+.profile {
+  background: rgba(255,255,255,.05);
+
+  padding: 10px 18px;
+
+  border-radius: 50px;
+}

@@ -1,0 +1,127 @@
+.ai-page{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px;
+}
+
+.ai-header{
+
+    margin-bottom:30px;
+
+    h1{
+
+        font-size:2.4rem;
+
+        margin-bottom:10px;
+
+        color:white;
+    }
+
+    p{
+
+        color:#64748b;
+
+        font-size:1rem;
+    }
+
+}
+
+.input-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+textarea{
+
+    width:100%;
+
+    resize:none;
+
+    border:none;
+
+    outline:none;
+
+    padding:18px;
+
+    font-size:16px;
+
+    background:#f8fafc;
+
+    border-radius:12px;
+    color:black;
+    min-height:320px;
+}
+
+.button-group{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.analyze-btn{
+
+    background:#4f46e5;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.analyze-btn:hover{
+
+    background:#4338ca;
+}
+
+.clear-btn{
+
+    background:#528ad2;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+.error-box{
+
+    margin-top:20px;
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+    padding:18px;
+
+    border-radius:10px;
+
+}

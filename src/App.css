@@ -1,0 +1,6 @@
+.app-container{
+    background-color: #0F172A;
+    color:rgb(225, 142, 225);
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}   
